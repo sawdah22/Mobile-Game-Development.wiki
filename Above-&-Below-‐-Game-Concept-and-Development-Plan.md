@@ -1,5 +1,5 @@
 # Initial game concept and development plan
-This issue will be used as the initial high level plan for my Mobile Game Development project. The plan will be updated as the concept develops and decisions are made. I will then use my Kanban board as my working checklist, where this overall plan is broken down into smaller development tasks. 
+This Wiki page serves as the initial high level plan for my Mobile Game Development project. The plan will be updated as the concept develops and decisions are made. I will then use my Kanban board as my working checklist, where this overall plan is broken down into smaller development tasks. 
 
 ## Game Concept 
 Working Title: Above and Below 
