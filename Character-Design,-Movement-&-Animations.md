@@ -73,21 +73,21 @@ MushroomBuddy_Idle.anim
 MushroomBuddy_Walk.anim
 
 I used Unity’s Animator Controller to manage the transition between the idle and walking states.The idle animation is the default state, while a Boolean parameter named isWalking determines whether the character should switch to the walking animation.This allows the character to remain idle when stationary and automatically play the walking animation when moving.
-[INSERT IMAGE: Unity Sprite Editor showing the sliced Mushroom Buddy frames]
 
+<img width="556" height="597" alt="Screenshot 2026-10-21 160734" src="https://github.com/user-attachments/assets/4c828827-1630-44eb-9205-b5a828648f8e" />
 Figure 6: Configuring the character sprite sheet in Unity.
 
-[INSERT IMAGE: Unity Animator showing Idle and Walk states]
+<img width="1100" height="549" alt="Screenshot 2026-10-21 160836" src="https://github.com/user-attachments/assets/bb008d49-c927-423e-bf14-7125065ad4ee" />
 
-Figure 7: Animator Controller used to manage the idle and walking animations.
+Figure 7: Animator Controller showing the idle, walking and jumping states and their transitions.
 
 ### 1.6 Implementing Character Movement
 
 To control Mushroom Buddy, I created a C# script named MushroomBuddyMovement.cs. The script uses Unity’s Rigidbody2D component to control horizontal movement and jumping. Horizontal input is read using Input.GetAxis("Horizontal"), allowing the character to move left and right using the keyboard. The horizontal movement is applied through Rigidbody2D.linearVelocity, while the vertical velocity is preserved so that gravity and jumping continue to function correctly.I also used SpriteRenderer.flipX to change the direction the character faces. This allows the same sprites to be used for movement in both directions without needing to create a separate set of mirrored animations.The isWalking Animator parameter is updated according to whether the player is moving.
 
-[INSERT IMAGE: Unity screenshot showing Mushroom Buddy moving on the platform]
-
-Figure 8: Testing Mushroom Buddy’s horizontal movement in Unity.
+<img width="500" height="406" alt="Screenshot 2026-10-21 161408" src="https://github.com/user-attachments/assets/5f05ac89-5345-438c-b7ce-5a2c20ee2518" />
+<img width="500" height="377" alt="Screenshot 2026-10-21 161417" src="https://github.com/user-attachments/assets/b29dcbd0-f5ce-4d3e-b41d-3e6baee5609b" />
+Figure 8: Testing horizontal movement and sprite flipping in Unity. Mushroom Buddy changes direction depending on the players movement input. 
 
 ### 1.7 Implementing Jumping and Ground Detection
 
