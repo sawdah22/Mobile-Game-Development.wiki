@@ -22,12 +22,15 @@ I created Mushroom Buddy using Pixilart on a 64 × 64 canvas. I began by drawing
 Once the outline was complete, I introduced the colour palette, including the red mushroom cap, white spots, pink shading and green accents.
 
 <img width="300" height="300" alt="IMG_0010" src="https://github.com/user-attachments/assets/2d4960ea-c756-4d48-a92d-b704bd9b8dd2" />
+
 Figure 1: Early development of Mushroom Buddy’s silhouette 
 
 <img width="300" height="300" alt="IMG_0011" src="https://github.com/user-attachments/assets/b8538d7d-a520-423b-a12c-e57cfe1d3b07" />
+
 Figure 2: Adding colours and details to the character.
 
 <img width="300" height="300" alt="IMG_0012" src="https://github.com/user-attachments/assets/1b8e2551-5c0e-4d20-bbe6-559cb5198227" />
+
 Figure 3: Completed Mushroom Buddy character design.
 
 Working at 64 × 64 pixels meant that individual pixel placement was important. I needed to ensure the character remained clear and recognisable without adding unnecessary detail.
@@ -45,6 +48,7 @@ Opposite leg stepping forward.
 I created the frames by making small changes to the character’s legs and body position while keeping the overall design consistent.
 
 <img width="500" height="100" alt="IMG_0016" src="https://github.com/user-attachments/assets/4a58e728-6fee-424a-b4fb-7b0fb52443c2" />
+
 Figure 4: Four-frame walking animation created for Mushroom Buddy.
 
 Using fewer frames made the animation easier to manage while still producing a suitable walking effect for the game.
@@ -56,6 +60,7 @@ I also created separate sprites for Mushroom Buddy’s jumping movement. These a
 Current progress: The jumping sprites have been created, but the jumping and falling animations have not yet been fully implemented in Unity.
 
 <img width="400" height="100" alt="IMG_0018" src="https://github.com/user-attachments/assets/d9fee464-d96b-45a2-87cb-94d9eb74bfe6" />
+
 Figure 5: Jumping sprite designed for Mushroom Buddy.
 
 ### 1.5 Importing Mushroom Buddy into Unity
@@ -141,7 +146,6 @@ I created Hooded Adventurer using Pixilart on a 64 × 64 canvas. I began by outl
 <img width="300" height="300" alt="IMG_0020" src="https://github.com/user-attachments/assets/22077d62-f1d9-4700-baa4-1f89a86b00a0" />
 
 Figure 9: Initial outline of Hooded Adventurer.
-
 
 <img width="200" height="200" alt="IMG_0021" src="https://github.com/user-attachments/assets/6f910fcf-5a15-42b6-bfd2-d36a95a88af4" />
 
