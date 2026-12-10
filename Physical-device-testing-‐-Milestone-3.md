@@ -90,6 +90,8 @@ The November builds have been grouped by date because the exact relationship bet
 
 ## Build History Evidence
 
+<img width="603" height="1311" alt="IMG_2335" src="https://github.com/user-attachments/assets/5aeb26ea-bfe8-4b30-bbac-b4c6ad534202" />
+
 *Figure 1: University iOS build server history showing builds generated between 14 November and 9 December 2026.*
 
 ## Testing Evaluation
